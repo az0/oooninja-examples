@@ -1,0 +1,7 @@
+round,first_method,serial_seconds,batch_seconds,two_workers_seconds
+1,serial,7.235,3.323,2.321
+2,batch,7.434,3.473,1.970
+3,two_workers,7.236,2.923,1.971
+4,serial,7.390,3.074,1.821
+5,batch,7.587,3.322,2.021
+6,two_workers,7.388,3.123,1.870
